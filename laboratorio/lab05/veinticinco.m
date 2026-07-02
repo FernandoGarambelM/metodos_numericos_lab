@@ -1,0 +1,6 @@
+% Crear un texto estático
+f = figure;
+e1 = uicontrol(f, "style", "text", ...
+"string", "Esto es un texto estático", ...
+"position", [10 300 300 40]);
+

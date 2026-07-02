@@ -1,0 +1,6 @@
+% Crear un botón simple
+f = figure;
+e1 = uicontrol(f, "style", "pushbutton", ...
+"string", "botón", ...
+"position", [10 300 300 40]);
+

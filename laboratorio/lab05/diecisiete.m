@@ -1,0 +1,6 @@
+% Crear un botón desplegable
+f = figure;
+e1 = uicontrol(f, "style", "popupmenu", ...
+"string", "menú desplegable", ...
+"position", [10 60 300 40]);
+

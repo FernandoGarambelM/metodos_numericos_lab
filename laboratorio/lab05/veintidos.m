@@ -1,0 +1,6 @@
+% Crear un radiobutton
+f = figure;
+e1 = uicontrol(f, "style", "radiobutton", ...
+"string", "botón elegir", ...
+"position", [10 300 300 40]);
+

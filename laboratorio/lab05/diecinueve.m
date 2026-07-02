@@ -1,0 +1,6 @@
+% Crear un menú desplegable con opciones
+f = figure;
+e1 = uicontrol(f, "style", "popupmenu", ...
+"string", {"1","2","3","4","5","6","7","8","9","10"}, ...
+"position", [10 300 300 40]);
+
